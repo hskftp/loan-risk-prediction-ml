@@ -1,0 +1,16 @@
+feature,iqr_outliers,iqr_pct,zscore_outliers,zscore_pct
+current_balance,1015,5.08,362,1.81
+public_records,1003,5.01,1003,5.01
+total_credit_limit,950,4.75,346,1.73
+monthly_income,924,4.62,326,1.63
+annual_income,924,4.62,326,1.63
+num_of_delinquencies,364,1.82,121,0.6
+num_of_open_accounts,283,1.42,126,0.63
+debt_to_income_ratio,262,1.31,121,0.6
+installment,150,0.75,80,0.4
+delinquency_history,142,0.71,142,0.71
+interest_rate,141,0.7,48,0.24
+loan_amount,76,0.38,38,0.19
+credit_score,74,0.37,34,0.17
+age,0,0.0,0,0.0
+loan_term,0,0.0,0,0.0
